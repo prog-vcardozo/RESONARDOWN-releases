@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.1",
   "published": "2026-12-12",
-  "url": "versiones/ResonarDown-1.2.0.zip",
-  "size": 190914,
-  "sha256": "8ddcdc1096471f9b46b41194f01ae980ac2614dde933bb9591ec5d61d90c555d",
-  "notes": "Correcciones importantes:\n- Spotify: el buscador de canciones es nuevo. En discos en vivo ya no se bajan canciones equivocadas, y encuentra muchas más que antes.\n- Spotify: las canciones vuelven a guardarse con su carátula (Spotify había cambiado el lugar de sus imágenes).\n- Las canciones de discos con nombres muy largos ya no se pierden al final de la descarga.\n- YouTube: se elige el audio normal en estéreo, sin volumen comprimido (DRC) ni 5.1.\n- Los enlaces cortos de Spotify (spotify.link) a álbumes y listas ahora funcionan.\n- Abrir ResonarDown dos veces ya no interrumpe las descargas en curso.\nMejoras:\n- Al volver a descargar una lista, solo se bajan las canciones nuevas.\n- Aviso cuando el motor de descargas está viejo y conviene actualizarlo.\n- Mensajes de error más claros y \"Reintentar las que faltan\" ya no borra el resto de la actividad."
+  "url": "versiones/ResonarDown-1.2.1.zip",
+  "size": 192315,
+  "sha256": "05c4c814cd5927f6e7c165419e3399b10b53a7aedcd3befc74cdc8afb6b11a67",
+  "notes": "Nuevo: recuperar carátulas.\n- En Ajustes > Carátulas, un botón busca de nuevo la carátula de las canciones que quedaron sin ella (por ejemplo, las de Spotify descargadas con versiones anteriores) y la incrusta en el archivo, sin volver a bajar la canción.\nIncluye todas las correcciones de la 1.2.0:\n- Spotify: buscador nuevo, ya no baja canciones equivocadas en discos en vivo, y vuelven las carátulas.\n- Las canciones de discos con nombres muy largos ya no se pierden.\n- YouTube: audio normal en estéreo, sin volumen comprimido (DRC) ni 5.1.\n- Al volver a descargar una lista, solo se bajan las canciones nuevas."
 }
