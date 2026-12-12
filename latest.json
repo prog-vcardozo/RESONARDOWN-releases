@@ -1,8 +1,8 @@
 {
-  "version": "1.1.1",
-  "published": "2026-10-23",
-  "url": "versiones/ResonarDown-1.1.1.zip",
-  "size": 187146,
-  "sha256": "e043f0360751e1a6d116fd536a2f45bdbf7e32c8e19a12f09a3da4858f66ffc7",
-  "notes": "Revisión de seguridad completa:\n- La conexión interna entre la ventana y el motor ahora solo acepta pedidos de la propia aplicación (protección contra páginas web maliciosas que intenten controlarla).\n- Política de contenido estricta en la interfaz: ningún texto de títulos, artistas o portadas puede ejecutar código.\n- Las portadas solo se descargan de sitios públicos y se verifica que sean imágenes reales.\n- Las actualizaciones exigen huella sha256 y conexión segura; el origen queda fijo en GitHub.\n- Componentes con versiones fijas y reparación automática limitada a paquetes conocidos.\n- El desinstalador solo borra descargas dentro de tu carpeta de música de ResonarDown.\n- \"Abrir\" solo reproduce música o video; otros archivos se muestran en el Explorador.\n- El registro de actividad ya no crece sin límite."
+  "version": "1.2.0",
+  "published": "2026-12-12",
+  "url": "versiones/ResonarDown-1.2.0.zip",
+  "size": 190914,
+  "sha256": "8ddcdc1096471f9b46b41194f01ae980ac2614dde933bb9591ec5d61d90c555d",
+  "notes": "Correcciones importantes:\n- Spotify: el buscador de canciones es nuevo. En discos en vivo ya no se bajan canciones equivocadas, y encuentra muchas más que antes.\n- Spotify: las canciones vuelven a guardarse con su carátula (Spotify había cambiado el lugar de sus imágenes).\n- Las canciones de discos con nombres muy largos ya no se pierden al final de la descarga.\n- YouTube: se elige el audio normal en estéreo, sin volumen comprimido (DRC) ni 5.1.\n- Los enlaces cortos de Spotify (spotify.link) a álbumes y listas ahora funcionan.\n- Abrir ResonarDown dos veces ya no interrumpe las descargas en curso.\nMejoras:\n- Al volver a descargar una lista, solo se bajan las canciones nuevas.\n- Aviso cuando el motor de descargas está viejo y conviene actualizarlo.\n- Mensajes de error más claros y \"Reintentar las que faltan\" ya no borra el resto de la actividad."
 }
