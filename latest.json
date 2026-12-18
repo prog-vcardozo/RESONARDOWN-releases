@@ -1,8 +1,8 @@
 {
-  "version": "1.2.1",
-  "published": "2026-12-12",
-  "url": "versiones/ResonarDown-1.2.1.zip",
-  "size": 192315,
-  "sha256": "05c4c814cd5927f6e7c165419e3399b10b53a7aedcd3befc74cdc8afb6b11a67",
-  "notes": "Nuevo: recuperar carátulas.\n- En Ajustes > Carátulas, un botón busca de nuevo la carátula de las canciones que quedaron sin ella (por ejemplo, las de Spotify descargadas con versiones anteriores) y la incrusta en el archivo, sin volver a bajar la canción.\nIncluye todas las correcciones de la 1.2.0:\n- Spotify: buscador nuevo, ya no baja canciones equivocadas en discos en vivo, y vuelven las carátulas.\n- Las canciones de discos con nombres muy largos ya no se pierden.\n- YouTube: audio normal en estéreo, sin volumen comprimido (DRC) ni 5.1.\n- Al volver a descargar una lista, solo se bajan las canciones nuevas."
+  "version": "1.3.0",
+  "published": "2026-12-18",
+  "url": "versiones/ResonarDown-1.3.0.zip",
+  "size": 196406,
+  "sha256": "801004bae52a13edfdf2d63c326fbf057c7f4a29990056396928811c1eacff2b",
+  "notes": "Nuevo diseño de la pantalla principal:\n- La app toma los colores de la carátula de la canción que analizas.\n- Un tocadiscos animado muestra tu última descarga; haz clic para escucharla.\n- \"Lo último en tu biblioteca\": tus últimas 12 canciones a la vista, listas para reproducir.\n- Arrastra un enlace desde el navegador a la ventana y se analiza solo.\n- Fondo con movimiento, íconos de cada plataforma y botón de tema renovado.\nIncluye todo lo anterior: recuperar carátulas (Ajustes > Carátulas), buscador de Spotify más preciso y descargas más confiables."
 }
